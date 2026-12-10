@@ -1,0 +1,23 @@
+{
+  "w": 2000,
+  "h": 854,
+  "layers": [
+    {
+      "src": "frame_0.webp",
+      "depth": 1,
+      "cut": true,
+      "frames": [
+        "frame_0.webp",
+        "frame_1.webp",
+        "frame_2.webp",
+        "frame_3.webp"
+      ],
+      "times": [
+        0,
+        2.2,
+        4.4,
+        6.6
+      ]
+    }
+  ]
+}

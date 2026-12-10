@@ -1,0 +1,54 @@
+{
+  "w": 2000,
+  "h": 1125,
+  "layers": [
+    {
+      "src": "sky.webp",
+      "depth": 0
+    },
+    {
+      "src": "far.webp",
+      "depth": 0.3
+    },
+    {
+      "src": "mid.webp",
+      "depth": 0.6
+    },
+    {
+      "src": "front.webp",
+      "depth": 1
+    }
+  ],
+  "fx": {
+    "lights": [
+      {
+        "x": 0.8623,
+        "y": 0.7857,
+        "r": 0.0597,
+        "color": "#ffb04a",
+        "kind": "fire",
+        "band": "front"
+      },
+      {
+        "x": 0.372,
+        "y": 0.6606,
+        "r": 0.0833,
+        "color": "#ffb04a",
+        "kind": "fire",
+        "band": "front"
+      }
+    ],
+    "glow": {
+      "x": 0.3593,
+      "y": 0.3305,
+      "r": 0.0967,
+      "behind": "front"
+    },
+    "fog": {
+      "y0": 0.872,
+      "y1": 0.592
+    },
+    "depth": 0.8,
+    "light": "#ffd36a"
+  }
+}

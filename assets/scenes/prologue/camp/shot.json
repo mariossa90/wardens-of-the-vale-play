@@ -1,0 +1,69 @@
+{
+  "w": 2000,
+  "h": 854,
+  "layers": [
+    {
+      "src": "sky.webp",
+      "depth": 0
+    },
+    {
+      "src": "far.webp",
+      "depth": 0.3
+    },
+    {
+      "src": "mid.webp",
+      "depth": 0.6
+    },
+    {
+      "src": "hero_0.webp",
+      "depth": 0.6,
+      "cut": true,
+      "frames": [
+        "hero_0.webp",
+        "hero_1.webp",
+        "hero_2.webp",
+        "hero_3.webp"
+      ],
+      "times": [
+        4.3,
+        4.5,
+        5.6,
+        7.6
+      ]
+    },
+    {
+      "src": "front.webp",
+      "depth": 1
+    }
+  ],
+  "fx": {
+    "fire": {
+      "x": 0.3772,
+      "y": 0.7666,
+      "r": 0.1218
+    },
+    "embers": {
+      "x": 0.3775,
+      "y": 0.6775
+    },
+    "light": "#ffb050",
+    "streak": {
+      "from": [
+        0.61,
+        -0.045
+      ],
+      "to": [
+        0.445,
+        0.452
+      ],
+      "depth": 0,
+      "at": 4.2
+    },
+    "flash": {
+      "x": 0.445,
+      "y": 0.39,
+      "r": 0.17
+    },
+    "streakBehind": "far"
+  }
+}

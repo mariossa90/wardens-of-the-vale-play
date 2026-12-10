@@ -1,0 +1,22 @@
+{
+  "w": 2000,
+  "h": 854,
+  "layers": [
+    {
+      "src": "sky.webp",
+      "depth": 0
+    },
+    {
+      "src": "far.webp",
+      "depth": 0.3
+    },
+    {
+      "src": "mid.webp",
+      "depth": 0.6
+    },
+    {
+      "src": "front.webp",
+      "depth": 1
+    }
+  ]
+}

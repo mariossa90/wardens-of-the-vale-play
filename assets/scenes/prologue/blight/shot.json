@@ -1,0 +1,104 @@
+{
+  "w": 2000,
+  "h": 854,
+  "layers": [
+    {
+      "src": "sky.webp",
+      "depth": 0
+    },
+    {
+      "src": "far.webp",
+      "depth": 0.3
+    },
+    {
+      "src": "march_far_0.webp",
+      "depth": 0.3,
+      "cut": true,
+      "frames": [
+        "march_far_0.webp",
+        "march_far_1.webp",
+        "march_far_2.webp",
+        "march_far_3.webp",
+        "march_far_4.webp",
+        "march_far_5.webp",
+        "march_far_6.webp",
+        "march_far_7.webp"
+      ],
+      "times": [
+        0.0,
+        1.5,
+        3.0,
+        4.5,
+        6.0,
+        7.5,
+        9.0,
+        10.5
+      ]
+    },
+    {
+      "src": "mid.webp",
+      "depth": 0.6
+    },
+    {
+      "src": "march_mid_0.webp",
+      "depth": 0.6,
+      "cut": true,
+      "frames": [
+        "march_mid_0.webp",
+        "march_mid_1.webp",
+        "march_mid_2.webp",
+        "march_mid_3.webp",
+        "march_mid_4.webp",
+        "march_mid_5.webp",
+        "march_mid_6.webp",
+        "march_mid_7.webp"
+      ],
+      "times": [
+        0.0,
+        1.5,
+        3.0,
+        4.5,
+        6.0,
+        7.5,
+        9.0,
+        10.5
+      ]
+    },
+    {
+      "src": "front.webp",
+      "depth": 1
+    },
+    {
+      "src": "march_front_0.webp",
+      "depth": 1,
+      "cut": true,
+      "frames": [
+        "march_front_0.webp",
+        "march_front_1.webp",
+        "march_front_2.webp",
+        "march_front_3.webp",
+        "march_front_4.webp",
+        "march_front_5.webp",
+        "march_front_6.webp",
+        "march_front_7.webp"
+      ],
+      "times": [
+        0.0,
+        1.5,
+        3.0,
+        4.5,
+        6.0,
+        7.5,
+        9.0,
+        10.5
+      ]
+    }
+  ],
+  "fx": {
+    "fog": {
+      "y0": 0.7294,
+      "y1": 0.6422
+    },
+    "depth": 0.6
+  }
+}

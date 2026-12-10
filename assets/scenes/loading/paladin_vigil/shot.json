@@ -1,0 +1,38 @@
+{
+  "w": 2000,
+  "h": 1125,
+  "anchorY": 0.85,
+  "layers": [
+    {
+      "src": "sky.webp",
+      "depth": 0
+    },
+    {
+      "src": "far.webp",
+      "depth": 0.3
+    },
+    {
+      "src": "mid.webp",
+      "depth": 0.6
+    },
+    {
+      "src": "front.webp",
+      "depth": 1
+    }
+  ],
+  "fx": {
+    "lights": [],
+    "glow": {
+      "x": 0.6557,
+      "y": 0.1047,
+      "r": 0.183,
+      "behind": "front"
+    },
+    "fog": {
+      "y0": 0.98,
+      "y1": 0.76
+    },
+    "depth": 0.8,
+    "light": "#ffd36a"
+  }
+}

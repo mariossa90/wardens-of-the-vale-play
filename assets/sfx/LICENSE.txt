@@ -1,0 +1,9 @@
+Sound effects used by the game (src/game/sfx.ts), converted to mono ogg.
+
+Most files: "Free Fantasy SFX Pack" by TomMusic (https://tommusic.itch.io/free-fantasy-200-sfx-pack).
+Royalty-free, may be used in commercial and other projects; credit appreciated, not required;
+the sounds may not be resold or redistributed as an asset pack. Credit: TomMusic.
+
+zap_1..5.ogg: "Basic Spell Impacts" by lentikula (https://lentikula.itch.io/freecc0-basic-spell-impacts-sfx), CC0.
+
+The originals are in assets-src/ (git-ignored): tommusic-fantasy, lentikula-spell-impacts.

@@ -1,0 +1,44 @@
+{
+  "w": 2000,
+  "h": 854,
+  "layers": [
+    {
+      "src": "sky.webp",
+      "depth": 0
+    },
+    {
+      "src": "far.webp",
+      "depth": 0.3
+    },
+    {
+      "src": "mid_0.webp",
+      "depth": 0.6,
+      "cut": true,
+      "frames": [
+        "mid_0.webp",
+        "mid_1.webp",
+        "mid_2.webp",
+        "mid_3.webp"
+      ],
+      "times": [
+        0,
+        1.6,
+        3.0,
+        4.4
+      ]
+    },
+    {
+      "src": "front.webp",
+      "depth": 1
+    }
+  ],
+  "fx": {
+    "glow": {
+      "x": 0.4747,
+      "y": 0.1898,
+      "r": 0.0401,
+      "behind": "front"
+    },
+    "light": "#ffd36a"
+  }
+}

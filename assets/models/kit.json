@@ -1,0 +1,1030 @@
+{
+ "models": [
+  {
+   "name": "artifact_cradle",
+   "file": "artifact_cradle.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "artifact_crystal",
+   "file": "artifact_crystal.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "artifact_lantern",
+   "file": "artifact_lantern.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "bastion_plaza",
+   "file": "bastion_plaza.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "campfire",
+   "file": "campfire.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "cliff_edge",
+   "file": "cliff_edge.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "cliff_full",
+   "file": "cliff_full.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "cliff_inner",
+   "file": "cliff_inner.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "cliff_outer",
+   "file": "cliff_outer.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "cliff_ramp",
+   "file": "cliff_ramp.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "crater",
+   "file": "crater.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "def_caltrops",
+   "file": "def_caltrops.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "def_cauldron",
+   "file": "def_cauldron.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "def_horn",
+   "file": "def_horn.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "def_tar",
+   "file": "def_tar.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "fel_spikes",
+   "file": "fel_spikes.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "fel_vent",
+   "file": "fel_vent.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "gate_portcullis",
+   "file": "gate_portcullis.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "gatehouse_broken",
+   "file": "gatehouse_broken.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "gatehouse_damaged",
+   "file": "gatehouse_damaged.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "gatehouse_intact",
+   "file": "gatehouse_intact.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "gloameye",
+   "file": "gloameye.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "gloamking",
+   "file": "gloamking.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "gore_roots",
+   "file": "gore_roots.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "gore_tree",
+   "file": "gore_tree.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "hearse",
+   "file": "hearse.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "hub_barracks",
+   "file": "hub_barracks.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "hub_deeds",
+   "file": "hub_deeds.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "hub_forge",
+   "file": "hub_forge.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "hub_runeweave",
+   "file": "hub_runeweave.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_berserker",
+   "file": "kk_berserker.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_bonearcher",
+   "file": "kk_bonearcher.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_boss",
+   "file": "kk_boss.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_brute",
+   "file": "kk_brute.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_disc",
+   "file": "kk_disc.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_dread",
+   "file": "kk_dread.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_footman",
+   "file": "kk_footman.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_ghoul",
+   "file": "kk_ghoul.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_grave_crook",
+   "file": "kk_grave_crook.glb",
+   "kind": "item",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_gravecaller",
+   "file": "kk_gravecaller.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_hexer",
+   "file": "kk_hexer.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_holy",
+   "file": "kk_holy.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_hunter",
+   "file": "kk_hunter.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_loot_sack",
+   "file": "kk_loot_sack.glb",
+   "kind": "item",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_mage",
+   "file": "kk_mage.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_paladin",
+   "file": "kk_paladin.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_paladin_hammer",
+   "file": "kk_paladin_hammer.glb",
+   "kind": "item",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_paladin_shield",
+   "file": "kk_paladin_shield.glb",
+   "kind": "item",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_pilferer",
+   "file": "kk_pilferer.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_postmage",
+   "file": "kk_postmage.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_postmage_staff",
+   "file": "kk_postmage_staff.glb",
+   "kind": "item",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_postwarlock",
+   "file": "kk_postwarlock.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_postwarlock_staff",
+   "file": "kk_postwarlock_staff.glb",
+   "kind": "item",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_priest",
+   "file": "kk_priest.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_priest_staff",
+   "file": "kk_priest_staff.glb",
+   "kind": "item",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_runner",
+   "file": "kk_runner.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_shade",
+   "file": "kk_shade.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_shadow",
+   "file": "kk_shadow.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_shaman",
+   "file": "kk_shaman.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_shieldbearer",
+   "file": "kk_shieldbearer.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_stormmace",
+   "file": "kk_stormmace.glb",
+   "kind": "item",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_stormshaman",
+   "file": "kk_stormshaman.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_tower_shield",
+   "file": "kk_tower_shield.glb",
+   "kind": "item",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_ward_shield",
+   "file": "kk_ward_shield.glb",
+   "kind": "item",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_ward_staff",
+   "file": "kk_ward_staff.glb",
+   "kind": "item",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_warder",
+   "file": "kk_warder.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "kk_weaponmaster",
+   "file": "kk_weaponmaster.glb",
+   "kind": "character",
+   "scale": 1.0
+  },
+  {
+   "name": "lampmoth",
+   "file": "lampmoth.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "loot_chest_1",
+   "file": "loot_chest_1.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "loot_chest_2",
+   "file": "loot_chest_2.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "loot_chest_3",
+   "file": "loot_chest_3.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "loot_chest_4",
+   "file": "loot_chest_4.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "loot_chest_5",
+   "file": "loot_chest_5.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "portal_arch",
+   "file": "portal_arch.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "post_ladder",
+   "file": "post_ladder.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "raven",
+   "file": "raven.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "rune_stone_active",
+   "file": "rune_stone_active.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "rune_stone_empty",
+   "file": "rune_stone_empty.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "rune_stone_locked",
+   "file": "rune_stone_locked.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "snare",
+   "file": "snare.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_1",
+   "file": "tower_mage_1.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_2",
+   "file": "tower_mage_2.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_3",
+   "file": "tower_mage_3.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_3_arcane",
+   "file": "tower_mage_3_arcane.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_3_frost",
+   "file": "tower_mage_3_frost.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_3_pyro",
+   "file": "tower_mage_3_pyro.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_4",
+   "file": "tower_mage_4.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_4_arcane",
+   "file": "tower_mage_4_arcane.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_4_frost",
+   "file": "tower_mage_4_frost.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_4_pyro",
+   "file": "tower_mage_4_pyro.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_5",
+   "file": "tower_mage_5.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_5_arcane",
+   "file": "tower_mage_5_arcane.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_5_frost",
+   "file": "tower_mage_5_frost.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_mage_5_pyro",
+   "file": "tower_mage_5_pyro.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_1",
+   "file": "tower_priest_1.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_2",
+   "file": "tower_priest_2.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_3",
+   "file": "tower_priest_3.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_3_disc",
+   "file": "tower_priest_3_disc.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_3_holy",
+   "file": "tower_priest_3_holy.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_3_shadow",
+   "file": "tower_priest_3_shadow.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_4",
+   "file": "tower_priest_4.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_4_disc",
+   "file": "tower_priest_4_disc.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_4_holy",
+   "file": "tower_priest_4_holy.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_4_shadow",
+   "file": "tower_priest_4_shadow.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_5",
+   "file": "tower_priest_5.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_5_disc",
+   "file": "tower_priest_5_disc.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_5_holy",
+   "file": "tower_priest_5_holy.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_priest_5_shadow",
+   "file": "tower_priest_5_shadow.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_1",
+   "file": "tower_ranger_1.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_2",
+   "file": "tower_ranger_2.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_3",
+   "file": "tower_ranger_3.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_3_marksman",
+   "file": "tower_ranger_3_marksman.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_3_raven",
+   "file": "tower_ranger_3_raven.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_3_trapper",
+   "file": "tower_ranger_3_trapper.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_4",
+   "file": "tower_ranger_4.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_4_marksman",
+   "file": "tower_ranger_4_marksman.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_4_raven",
+   "file": "tower_ranger_4_raven.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_4_trapper",
+   "file": "tower_ranger_4_trapper.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_5",
+   "file": "tower_ranger_5.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_5_marksman",
+   "file": "tower_ranger_5_marksman.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_5_raven",
+   "file": "tower_ranger_5_raven.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_ranger_5_trapper",
+   "file": "tower_ranger_5_trapper.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_spot",
+   "file": "tower_spot.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_trim_mage_1",
+   "file": "tower_trim_mage_1.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_trim_mage_2",
+   "file": "tower_trim_mage_2.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_trim_priest_1",
+   "file": "tower_trim_priest_1.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_trim_priest_2",
+   "file": "tower_trim_priest_2.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_trim_ranger_1",
+   "file": "tower_trim_ranger_1.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_trim_ranger_2",
+   "file": "tower_trim_ranger_2.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_trim_warlock_1",
+   "file": "tower_trim_warlock_1.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_trim_warlock_2",
+   "file": "tower_trim_warlock_2.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_trim_warrior_1",
+   "file": "tower_trim_warrior_1.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_trim_warrior_2",
+   "file": "tower_trim_warrior_2.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_1",
+   "file": "tower_warlock_1.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_2",
+   "file": "tower_warlock_2.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_3",
+   "file": "tower_warlock_3.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_3_binder",
+   "file": "tower_warlock_3_binder.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_3_plague",
+   "file": "tower_warlock_3_plague.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_3_reaper",
+   "file": "tower_warlock_3_reaper.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_4",
+   "file": "tower_warlock_4.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_4_binder",
+   "file": "tower_warlock_4_binder.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_4_plague",
+   "file": "tower_warlock_4_plague.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_4_reaper",
+   "file": "tower_warlock_4_reaper.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_5",
+   "file": "tower_warlock_5.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_5_binder",
+   "file": "tower_warlock_5_binder.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_5_plague",
+   "file": "tower_warlock_5_plague.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warlock_5_reaper",
+   "file": "tower_warlock_5_reaper.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_1",
+   "file": "tower_warrior_1.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_2",
+   "file": "tower_warrior_2.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_3",
+   "file": "tower_warrior_3.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_3_berserk",
+   "file": "tower_warrior_3_berserk.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_3_knights",
+   "file": "tower_warrior_3_knights.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_3_master",
+   "file": "tower_warrior_3_master.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_4",
+   "file": "tower_warrior_4.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_4_berserk",
+   "file": "tower_warrior_4_berserk.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_4_knights",
+   "file": "tower_warrior_4_knights.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_4_master",
+   "file": "tower_warrior_4_master.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_5",
+   "file": "tower_warrior_5.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_5_berserk",
+   "file": "tower_warrior_5_berserk.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_5_knights",
+   "file": "tower_warrior_5_knights.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "tower_warrior_5_master",
+   "file": "tower_warrior_5_master.glb",
+   "kind": "structure",
+   "scale": 7.0
+  },
+  {
+   "name": "wall_banner",
+   "file": "wall_banner.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "wall_brazier",
+   "file": "wall_brazier.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "wall_corner",
+   "file": "wall_corner.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "wall_half",
+   "file": "wall_half.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "wall_hoard",
+   "file": "wall_hoard.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "wall_seg",
+   "file": "wall_seg.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "wall_tower",
+   "file": "wall_tower.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "wall_tower_big",
+   "file": "wall_tower_big.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "wall_turret",
+   "file": "wall_turret.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  },
+  {
+   "name": "wolf",
+   "file": "wolf.glb",
+   "kind": "terrain",
+   "scale": 1.0
+  }
+ ]
+}
