@@ -1,0 +1,3614 @@
+{
+ "models": [
+  {
+   "path": "adventurers/characters/Barbarian.glb",
+   "pack": "adventurers",
+   "group": "characters",
+   "name": "Barbarian"
+  },
+  {
+   "path": "adventurers/characters/Knight.glb",
+   "pack": "adventurers",
+   "group": "characters",
+   "name": "Knight"
+  },
+  {
+   "path": "adventurers/characters/Mage.glb",
+   "pack": "adventurers",
+   "group": "characters",
+   "name": "Mage"
+  },
+  {
+   "path": "adventurers/characters/Ranger.glb",
+   "pack": "adventurers",
+   "group": "characters",
+   "name": "Ranger"
+  },
+  {
+   "path": "adventurers/characters/Rogue.glb",
+   "pack": "adventurers",
+   "group": "characters",
+   "name": "Rogue"
+  },
+  {
+   "path": "adventurers/characters/Rogue_Hooded.glb",
+   "pack": "adventurers",
+   "group": "characters",
+   "name": "Rogue_Hooded"
+  },
+  {
+   "path": "adventurers/items/arrow_bow.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "arrow_bow"
+  },
+  {
+   "path": "adventurers/items/arrow_bow_bundle.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "arrow_bow_bundle"
+  },
+  {
+   "path": "adventurers/items/arrow_crossbow.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "arrow_crossbow"
+  },
+  {
+   "path": "adventurers/items/arrow_crossbow_bundle.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "arrow_crossbow_bundle"
+  },
+  {
+   "path": "adventurers/items/axe_1handed.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "axe_1handed"
+  },
+  {
+   "path": "adventurers/items/axe_2handed.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "axe_2handed"
+  },
+  {
+   "path": "adventurers/items/bow.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "bow"
+  },
+  {
+   "path": "adventurers/items/bow_withString.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "bow_withString"
+  },
+  {
+   "path": "adventurers/items/crossbow_1handed.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "crossbow_1handed"
+  },
+  {
+   "path": "adventurers/items/crossbow_2handed.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "crossbow_2handed"
+  },
+  {
+   "path": "adventurers/items/dagger.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "dagger"
+  },
+  {
+   "path": "adventurers/items/mug_empty.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "mug_empty"
+  },
+  {
+   "path": "adventurers/items/mug_full.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "mug_full"
+  },
+  {
+   "path": "adventurers/items/quiver.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "quiver"
+  },
+  {
+   "path": "adventurers/items/shield_badge.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "shield_badge"
+  },
+  {
+   "path": "adventurers/items/shield_badge_color.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "shield_badge_color"
+  },
+  {
+   "path": "adventurers/items/shield_round.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "shield_round"
+  },
+  {
+   "path": "adventurers/items/shield_round_barbarian.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "shield_round_barbarian"
+  },
+  {
+   "path": "adventurers/items/shield_round_color.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "shield_round_color"
+  },
+  {
+   "path": "adventurers/items/shield_spikes.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "shield_spikes"
+  },
+  {
+   "path": "adventurers/items/shield_spikes_color.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "shield_spikes_color"
+  },
+  {
+   "path": "adventurers/items/shield_square.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "shield_square"
+  },
+  {
+   "path": "adventurers/items/shield_square_color.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "shield_square_color"
+  },
+  {
+   "path": "adventurers/items/smokebomb.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "smokebomb"
+  },
+  {
+   "path": "adventurers/items/spellbook_closed.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "spellbook_closed"
+  },
+  {
+   "path": "adventurers/items/spellbook_open.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "spellbook_open"
+  },
+  {
+   "path": "adventurers/items/staff.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "staff"
+  },
+  {
+   "path": "adventurers/items/sword_1handed.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "sword_1handed"
+  },
+  {
+   "path": "adventurers/items/sword_2handed.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "sword_2handed"
+  },
+  {
+   "path": "adventurers/items/sword_2handed_color.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "sword_2handed_color"
+  },
+  {
+   "path": "adventurers/items/wand.gltf",
+   "pack": "adventurers",
+   "group": "items",
+   "name": "wand"
+  },
+  {
+   "path": "dungeon/banner_blue.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_blue"
+  },
+  {
+   "path": "dungeon/banner_brown.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_brown"
+  },
+  {
+   "path": "dungeon/banner_green.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_green"
+  },
+  {
+   "path": "dungeon/banner_patternA_blue.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternA_blue"
+  },
+  {
+   "path": "dungeon/banner_patternA_brown.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternA_brown"
+  },
+  {
+   "path": "dungeon/banner_patternA_green.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternA_green"
+  },
+  {
+   "path": "dungeon/banner_patternA_red.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternA_red"
+  },
+  {
+   "path": "dungeon/banner_patternA_white.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternA_white"
+  },
+  {
+   "path": "dungeon/banner_patternA_yellow.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternA_yellow"
+  },
+  {
+   "path": "dungeon/banner_patternB_blue.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternB_blue"
+  },
+  {
+   "path": "dungeon/banner_patternB_brown.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternB_brown"
+  },
+  {
+   "path": "dungeon/banner_patternB_green.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternB_green"
+  },
+  {
+   "path": "dungeon/banner_patternB_red.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternB_red"
+  },
+  {
+   "path": "dungeon/banner_patternB_white.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternB_white"
+  },
+  {
+   "path": "dungeon/banner_patternB_yellow.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternB_yellow"
+  },
+  {
+   "path": "dungeon/banner_patternC_blue.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternC_blue"
+  },
+  {
+   "path": "dungeon/banner_patternC_brown.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternC_brown"
+  },
+  {
+   "path": "dungeon/banner_patternC_green.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternC_green"
+  },
+  {
+   "path": "dungeon/banner_patternC_red.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternC_red"
+  },
+  {
+   "path": "dungeon/banner_patternC_white.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternC_white"
+  },
+  {
+   "path": "dungeon/banner_patternC_yellow.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_patternC_yellow"
+  },
+  {
+   "path": "dungeon/banner_red.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_red"
+  },
+  {
+   "path": "dungeon/banner_shield_blue.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_shield_blue"
+  },
+  {
+   "path": "dungeon/banner_shield_brown.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_shield_brown"
+  },
+  {
+   "path": "dungeon/banner_shield_green.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_shield_green"
+  },
+  {
+   "path": "dungeon/banner_shield_red.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_shield_red"
+  },
+  {
+   "path": "dungeon/banner_shield_white.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_shield_white"
+  },
+  {
+   "path": "dungeon/banner_shield_yellow.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_shield_yellow"
+  },
+  {
+   "path": "dungeon/banner_thin_blue.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_thin_blue"
+  },
+  {
+   "path": "dungeon/banner_thin_brown.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_thin_brown"
+  },
+  {
+   "path": "dungeon/banner_thin_green.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_thin_green"
+  },
+  {
+   "path": "dungeon/banner_thin_red.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_thin_red"
+  },
+  {
+   "path": "dungeon/banner_thin_white.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_thin_white"
+  },
+  {
+   "path": "dungeon/banner_thin_yellow.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_thin_yellow"
+  },
+  {
+   "path": "dungeon/banner_triple_blue.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_triple_blue"
+  },
+  {
+   "path": "dungeon/banner_triple_brown.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_triple_brown"
+  },
+  {
+   "path": "dungeon/banner_triple_green.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_triple_green"
+  },
+  {
+   "path": "dungeon/banner_triple_red.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_triple_red"
+  },
+  {
+   "path": "dungeon/banner_triple_white.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_triple_white"
+  },
+  {
+   "path": "dungeon/banner_triple_yellow.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_triple_yellow"
+  },
+  {
+   "path": "dungeon/banner_white.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_white"
+  },
+  {
+   "path": "dungeon/banner_yellow.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "banner_yellow"
+  },
+  {
+   "path": "dungeon/barrel_large.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "barrel_large"
+  },
+  {
+   "path": "dungeon/barrel_large_decorated.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "barrel_large_decorated"
+  },
+  {
+   "path": "dungeon/barrel_small.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "barrel_small"
+  },
+  {
+   "path": "dungeon/barrel_small_stack.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "barrel_small_stack"
+  },
+  {
+   "path": "dungeon/barrier.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "barrier"
+  },
+  {
+   "path": "dungeon/barrier_colum_half.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "barrier_colum_half"
+  },
+  {
+   "path": "dungeon/barrier_column.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "barrier_column"
+  },
+  {
+   "path": "dungeon/barrier_corner.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "barrier_corner"
+  },
+  {
+   "path": "dungeon/barrier_half.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "barrier_half"
+  },
+  {
+   "path": "dungeon/bed_decorated.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "bed_decorated"
+  },
+  {
+   "path": "dungeon/bed_floor.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "bed_floor"
+  },
+  {
+   "path": "dungeon/bed_frame.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "bed_frame"
+  },
+  {
+   "path": "dungeon/bottle_A_brown.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "bottle_A_brown"
+  },
+  {
+   "path": "dungeon/bottle_A_green.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "bottle_A_green"
+  },
+  {
+   "path": "dungeon/bottle_A_labeled_brown.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "bottle_A_labeled_brown"
+  },
+  {
+   "path": "dungeon/bottle_A_labeled_green.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "bottle_A_labeled_green"
+  },
+  {
+   "path": "dungeon/bottle_B_brown.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "bottle_B_brown"
+  },
+  {
+   "path": "dungeon/bottle_B_green.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "bottle_B_green"
+  },
+  {
+   "path": "dungeon/bottle_C_brown.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "bottle_C_brown"
+  },
+  {
+   "path": "dungeon/bottle_C_green.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "bottle_C_green"
+  },
+  {
+   "path": "dungeon/box_large.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "box_large"
+  },
+  {
+   "path": "dungeon/box_small.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "box_small"
+  },
+  {
+   "path": "dungeon/box_small_decorated.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "box_small_decorated"
+  },
+  {
+   "path": "dungeon/box_stacked.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "box_stacked"
+  },
+  {
+   "path": "dungeon/candle.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "candle"
+  },
+  {
+   "path": "dungeon/candle_lit.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "candle_lit"
+  },
+  {
+   "path": "dungeon/candle_melted.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "candle_melted"
+  },
+  {
+   "path": "dungeon/candle_thin.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "candle_thin"
+  },
+  {
+   "path": "dungeon/candle_thin_lit.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "candle_thin_lit"
+  },
+  {
+   "path": "dungeon/candle_triple.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "candle_triple"
+  },
+  {
+   "path": "dungeon/ceiling_tile.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "ceiling_tile"
+  },
+  {
+   "path": "dungeon/chair.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "chair"
+  },
+  {
+   "path": "dungeon/chest.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "chest"
+  },
+  {
+   "path": "dungeon/chest_gold.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "chest_gold"
+  },
+  {
+   "path": "dungeon/coin.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "coin"
+  },
+  {
+   "path": "dungeon/coin_stack_large.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "coin_stack_large"
+  },
+  {
+   "path": "dungeon/coin_stack_medium.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "coin_stack_medium"
+  },
+  {
+   "path": "dungeon/coin_stack_small.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "coin_stack_small"
+  },
+  {
+   "path": "dungeon/column.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "column"
+  },
+  {
+   "path": "dungeon/crates_stacked.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "crates_stacked"
+  },
+  {
+   "path": "dungeon/floor_dirt_large.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_dirt_large"
+  },
+  {
+   "path": "dungeon/floor_dirt_large_rocky.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_dirt_large_rocky"
+  },
+  {
+   "path": "dungeon/floor_dirt_small_A.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_dirt_small_A"
+  },
+  {
+   "path": "dungeon/floor_dirt_small_B.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_dirt_small_B"
+  },
+  {
+   "path": "dungeon/floor_dirt_small_C.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_dirt_small_C"
+  },
+  {
+   "path": "dungeon/floor_dirt_small_corner.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_dirt_small_corner"
+  },
+  {
+   "path": "dungeon/floor_dirt_small_D.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_dirt_small_D"
+  },
+  {
+   "path": "dungeon/floor_dirt_small_weeds.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_dirt_small_weeds"
+  },
+  {
+   "path": "dungeon/floor_foundation_allsides.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_foundation_allsides"
+  },
+  {
+   "path": "dungeon/floor_foundation_corner.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_foundation_corner"
+  },
+  {
+   "path": "dungeon/floor_foundation_diagonal_corner.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_foundation_diagonal_corner"
+  },
+  {
+   "path": "dungeon/floor_foundation_front.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_foundation_front"
+  },
+  {
+   "path": "dungeon/floor_foundation_front_and_back.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_foundation_front_and_back"
+  },
+  {
+   "path": "dungeon/floor_foundation_front_and_sides.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_foundation_front_and_sides"
+  },
+  {
+   "path": "dungeon/floor_tile_big_grate.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_big_grate"
+  },
+  {
+   "path": "dungeon/floor_tile_big_grate_open.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_big_grate_open"
+  },
+  {
+   "path": "dungeon/floor_tile_big_spikes.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_big_spikes"
+  },
+  {
+   "path": "dungeon/floor_tile_extralarge_grates.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_extralarge_grates"
+  },
+  {
+   "path": "dungeon/floor_tile_extralarge_grates_open.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_extralarge_grates_open"
+  },
+  {
+   "path": "dungeon/floor_tile_grate.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_grate"
+  },
+  {
+   "path": "dungeon/floor_tile_grate_open.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_grate_open"
+  },
+  {
+   "path": "dungeon/floor_tile_large.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_large"
+  },
+  {
+   "path": "dungeon/floor_tile_large_rocks.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_large_rocks"
+  },
+  {
+   "path": "dungeon/floor_tile_small.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_small"
+  },
+  {
+   "path": "dungeon/floor_tile_small_broken_A.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_small_broken_A"
+  },
+  {
+   "path": "dungeon/floor_tile_small_broken_B.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_small_broken_B"
+  },
+  {
+   "path": "dungeon/floor_tile_small_corner.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_small_corner"
+  },
+  {
+   "path": "dungeon/floor_tile_small_decorated.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_small_decorated"
+  },
+  {
+   "path": "dungeon/floor_tile_small_weeds_A.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_small_weeds_A"
+  },
+  {
+   "path": "dungeon/floor_tile_small_weeds_B.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_tile_small_weeds_B"
+  },
+  {
+   "path": "dungeon/floor_wood_large.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_wood_large"
+  },
+  {
+   "path": "dungeon/floor_wood_large_dark.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_wood_large_dark"
+  },
+  {
+   "path": "dungeon/floor_wood_small.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_wood_small"
+  },
+  {
+   "path": "dungeon/floor_wood_small_dark.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "floor_wood_small_dark"
+  },
+  {
+   "path": "dungeon/keg.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "keg"
+  },
+  {
+   "path": "dungeon/keg_decorated.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "keg_decorated"
+  },
+  {
+   "path": "dungeon/key.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "key"
+  },
+  {
+   "path": "dungeon/keyring.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "keyring"
+  },
+  {
+   "path": "dungeon/keyring_hanging.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "keyring_hanging"
+  },
+  {
+   "path": "dungeon/pillar.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "pillar"
+  },
+  {
+   "path": "dungeon/pillar_decorated.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "pillar_decorated"
+  },
+  {
+   "path": "dungeon/plate.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "plate"
+  },
+  {
+   "path": "dungeon/plate_food_A.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "plate_food_A"
+  },
+  {
+   "path": "dungeon/plate_food_B.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "plate_food_B"
+  },
+  {
+   "path": "dungeon/plate_small.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "plate_small"
+  },
+  {
+   "path": "dungeon/plate_stack.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "plate_stack"
+  },
+  {
+   "path": "dungeon/rubble_half.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "rubble_half"
+  },
+  {
+   "path": "dungeon/rubble_large.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "rubble_large"
+  },
+  {
+   "path": "dungeon/shelf_large.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "shelf_large"
+  },
+  {
+   "path": "dungeon/shelf_small.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "shelf_small"
+  },
+  {
+   "path": "dungeon/shelf_small_candles.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "shelf_small_candles"
+  },
+  {
+   "path": "dungeon/shelves.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "shelves"
+  },
+  {
+   "path": "dungeon/stairs.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs"
+  },
+  {
+   "path": "dungeon/stairs_long.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_long"
+  },
+  {
+   "path": "dungeon/stairs_long_modular_center.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_long_modular_center"
+  },
+  {
+   "path": "dungeon/stairs_long_modular_left.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_long_modular_left"
+  },
+  {
+   "path": "dungeon/stairs_long_modular_right.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_long_modular_right"
+  },
+  {
+   "path": "dungeon/stairs_modular_center.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_modular_center"
+  },
+  {
+   "path": "dungeon/stairs_modular_left.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_modular_left"
+  },
+  {
+   "path": "dungeon/stairs_modular_right.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_modular_right"
+  },
+  {
+   "path": "dungeon/stairs_narrow.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_narrow"
+  },
+  {
+   "path": "dungeon/stairs_wall_left.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_wall_left"
+  },
+  {
+   "path": "dungeon/stairs_wall_right.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_wall_right"
+  },
+  {
+   "path": "dungeon/stairs_walled.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_walled"
+  },
+  {
+   "path": "dungeon/stairs_wide.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_wide"
+  },
+  {
+   "path": "dungeon/stairs_wood.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_wood"
+  },
+  {
+   "path": "dungeon/stairs_wood_decorated.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stairs_wood_decorated"
+  },
+  {
+   "path": "dungeon/stool.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "stool"
+  },
+  {
+   "path": "dungeon/sword_shield.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "sword_shield"
+  },
+  {
+   "path": "dungeon/sword_shield_broken.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "sword_shield_broken"
+  },
+  {
+   "path": "dungeon/sword_shield_gold.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "sword_shield_gold"
+  },
+  {
+   "path": "dungeon/table_long.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_long"
+  },
+  {
+   "path": "dungeon/table_long_broken.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_long_broken"
+  },
+  {
+   "path": "dungeon/table_long_decorated_A.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_long_decorated_A"
+  },
+  {
+   "path": "dungeon/table_long_decorated_C.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_long_decorated_C"
+  },
+  {
+   "path": "dungeon/table_long_tablecloth.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_long_tablecloth"
+  },
+  {
+   "path": "dungeon/table_long_tablecloth_decorated_A.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_long_tablecloth_decorated_A"
+  },
+  {
+   "path": "dungeon/table_medium.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_medium"
+  },
+  {
+   "path": "dungeon/table_medium_broken.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_medium_broken"
+  },
+  {
+   "path": "dungeon/table_medium_decorated_A.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_medium_decorated_A"
+  },
+  {
+   "path": "dungeon/table_medium_tablecloth.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_medium_tablecloth"
+  },
+  {
+   "path": "dungeon/table_medium_tablecloth_decorated_B.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_medium_tablecloth_decorated_B"
+  },
+  {
+   "path": "dungeon/table_small.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_small"
+  },
+  {
+   "path": "dungeon/table_small_decorated_A.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_small_decorated_A"
+  },
+  {
+   "path": "dungeon/table_small_decorated_B.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "table_small_decorated_B"
+  },
+  {
+   "path": "dungeon/torch.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "torch"
+  },
+  {
+   "path": "dungeon/torch_lit.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "torch_lit"
+  },
+  {
+   "path": "dungeon/torch_mounted.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "torch_mounted"
+  },
+  {
+   "path": "dungeon/trunk_large_A.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "trunk_large_A"
+  },
+  {
+   "path": "dungeon/trunk_large_B.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "trunk_large_B"
+  },
+  {
+   "path": "dungeon/trunk_large_C.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "trunk_large_C"
+  },
+  {
+   "path": "dungeon/trunk_medium_A.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "trunk_medium_A"
+  },
+  {
+   "path": "dungeon/trunk_medium_B.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "trunk_medium_B"
+  },
+  {
+   "path": "dungeon/trunk_medium_C.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "trunk_medium_C"
+  },
+  {
+   "path": "dungeon/trunk_small_A.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "trunk_small_A"
+  },
+  {
+   "path": "dungeon/trunk_small_B.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "trunk_small_B"
+  },
+  {
+   "path": "dungeon/trunk_small_C.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "trunk_small_C"
+  },
+  {
+   "path": "dungeon/wall.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall"
+  },
+  {
+   "path": "dungeon/wall_arched.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_arched"
+  },
+  {
+   "path": "dungeon/wall_archedwindow_gated.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_archedwindow_gated"
+  },
+  {
+   "path": "dungeon/wall_archedwindow_gated_scaffold.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_archedwindow_gated_scaffold"
+  },
+  {
+   "path": "dungeon/wall_archedwindow_open.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_archedwindow_open"
+  },
+  {
+   "path": "dungeon/wall_broken.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_broken"
+  },
+  {
+   "path": "dungeon/wall_corner.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_corner"
+  },
+  {
+   "path": "dungeon/wall_corner_gated.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_corner_gated"
+  },
+  {
+   "path": "dungeon/wall_corner_scaffold.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_corner_scaffold"
+  },
+  {
+   "path": "dungeon/wall_corner_small.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_corner_small"
+  },
+  {
+   "path": "dungeon/wall_cracked.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_cracked"
+  },
+  {
+   "path": "dungeon/wall_crossing.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_crossing"
+  },
+  {
+   "path": "dungeon/wall_doorway.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_doorway"
+  },
+  {
+   "path": "dungeon/wall_doorway_scaffold.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_doorway_scaffold"
+  },
+  {
+   "path": "dungeon/wall_doorway_sides.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_doorway_sides"
+  },
+  {
+   "path": "dungeon/wall_doorway_Tsplit.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_doorway_Tsplit"
+  },
+  {
+   "path": "dungeon/wall_endcap.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_endcap"
+  },
+  {
+   "path": "dungeon/wall_gated.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_gated"
+  },
+  {
+   "path": "dungeon/wall_half.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_half"
+  },
+  {
+   "path": "dungeon/wall_half_endcap.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_half_endcap"
+  },
+  {
+   "path": "dungeon/wall_half_endcap_sloped.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_half_endcap_sloped"
+  },
+  {
+   "path": "dungeon/wall_open_scaffold.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_open_scaffold"
+  },
+  {
+   "path": "dungeon/wall_pillar.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_pillar"
+  },
+  {
+   "path": "dungeon/wall_scaffold.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_scaffold"
+  },
+  {
+   "path": "dungeon/wall_shelves.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_shelves"
+  },
+  {
+   "path": "dungeon/wall_sloped.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_sloped"
+  },
+  {
+   "path": "dungeon/wall_Tsplit.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_Tsplit"
+  },
+  {
+   "path": "dungeon/wall_Tsplit_sloped.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_Tsplit_sloped"
+  },
+  {
+   "path": "dungeon/wall_window_closed.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_window_closed"
+  },
+  {
+   "path": "dungeon/wall_window_closed_scaffold.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_window_closed_scaffold"
+  },
+  {
+   "path": "dungeon/wall_window_open.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_window_open"
+  },
+  {
+   "path": "dungeon/wall_window_open_scaffold.gltf",
+   "pack": "dungeon",
+   "group": "",
+   "name": "wall_window_open_scaffold"
+  },
+  {
+   "path": "forest/Bush_1_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_1_A_Color1"
+  },
+  {
+   "path": "forest/Bush_1_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_1_B_Color1"
+  },
+  {
+   "path": "forest/Bush_1_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_1_C_Color1"
+  },
+  {
+   "path": "forest/Bush_1_D_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_1_D_Color1"
+  },
+  {
+   "path": "forest/Bush_1_E_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_1_E_Color1"
+  },
+  {
+   "path": "forest/Bush_1_F_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_1_F_Color1"
+  },
+  {
+   "path": "forest/Bush_1_G_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_1_G_Color1"
+  },
+  {
+   "path": "forest/Bush_2_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_2_A_Color1"
+  },
+  {
+   "path": "forest/Bush_2_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_2_B_Color1"
+  },
+  {
+   "path": "forest/Bush_2_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_2_C_Color1"
+  },
+  {
+   "path": "forest/Bush_2_D_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_2_D_Color1"
+  },
+  {
+   "path": "forest/Bush_2_E_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_2_E_Color1"
+  },
+  {
+   "path": "forest/Bush_2_F_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_2_F_Color1"
+  },
+  {
+   "path": "forest/Bush_3_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_3_A_Color1"
+  },
+  {
+   "path": "forest/Bush_3_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_3_B_Color1"
+  },
+  {
+   "path": "forest/Bush_3_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_3_C_Color1"
+  },
+  {
+   "path": "forest/Bush_4_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_4_A_Color1"
+  },
+  {
+   "path": "forest/Bush_4_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_4_B_Color1"
+  },
+  {
+   "path": "forest/Bush_4_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_4_C_Color1"
+  },
+  {
+   "path": "forest/Bush_4_D_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_4_D_Color1"
+  },
+  {
+   "path": "forest/Bush_4_E_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_4_E_Color1"
+  },
+  {
+   "path": "forest/Bush_4_F_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Bush_4_F_Color1"
+  },
+  {
+   "path": "forest/Grass_1_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_1_A_Color1"
+  },
+  {
+   "path": "forest/Grass_1_A_Singlesided_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_1_A_Singlesided_Color1"
+  },
+  {
+   "path": "forest/Grass_1_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_1_B_Color1"
+  },
+  {
+   "path": "forest/Grass_1_B_Singlesided_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_1_B_Singlesided_Color1"
+  },
+  {
+   "path": "forest/Grass_1_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_1_C_Color1"
+  },
+  {
+   "path": "forest/Grass_1_C_Singlesided_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_1_C_Singlesided_Color1"
+  },
+  {
+   "path": "forest/Grass_1_D_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_1_D_Color1"
+  },
+  {
+   "path": "forest/Grass_1_D_Singlesided_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_1_D_Singlesided_Color1"
+  },
+  {
+   "path": "forest/Grass_1_Mesh.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_1_Mesh"
+  },
+  {
+   "path": "forest/Grass_1_SingleSided_Mesh.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_1_SingleSided_Mesh"
+  },
+  {
+   "path": "forest/Grass_2_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_2_A_Color1"
+  },
+  {
+   "path": "forest/Grass_2_A_Singlesided_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_2_A_Singlesided_Color1"
+  },
+  {
+   "path": "forest/Grass_2_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_2_B_Color1"
+  },
+  {
+   "path": "forest/Grass_2_B_Singlesided_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_2_B_Singlesided_Color1"
+  },
+  {
+   "path": "forest/Grass_2_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_2_C_Color1"
+  },
+  {
+   "path": "forest/Grass_2_C_Singlesided_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_2_C_Singlesided_Color1"
+  },
+  {
+   "path": "forest/Grass_2_D_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_2_D_Color1"
+  },
+  {
+   "path": "forest/Grass_2_D_Singlesided_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_2_D_Singlesided_Color1"
+  },
+  {
+   "path": "forest/Grass_2_Mesh.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_2_Mesh"
+  },
+  {
+   "path": "forest/Grass_2_SingleSided_Mesh.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Grass_2_SingleSided_Mesh"
+  },
+  {
+   "path": "forest/Rock_1_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_A_Color1"
+  },
+  {
+   "path": "forest/Rock_1_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_B_Color1"
+  },
+  {
+   "path": "forest/Rock_1_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_C_Color1"
+  },
+  {
+   "path": "forest/Rock_1_D_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_D_Color1"
+  },
+  {
+   "path": "forest/Rock_1_E_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_E_Color1"
+  },
+  {
+   "path": "forest/Rock_1_F_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_F_Color1"
+  },
+  {
+   "path": "forest/Rock_1_G_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_G_Color1"
+  },
+  {
+   "path": "forest/Rock_1_H_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_H_Color1"
+  },
+  {
+   "path": "forest/Rock_1_I_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_I_Color1"
+  },
+  {
+   "path": "forest/Rock_1_J_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_J_Color1"
+  },
+  {
+   "path": "forest/Rock_1_K_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_K_Color1"
+  },
+  {
+   "path": "forest/Rock_1_L_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_L_Color1"
+  },
+  {
+   "path": "forest/Rock_1_M_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_M_Color1"
+  },
+  {
+   "path": "forest/Rock_1_N_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_N_Color1"
+  },
+  {
+   "path": "forest/Rock_1_O_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_O_Color1"
+  },
+  {
+   "path": "forest/Rock_1_P_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_P_Color1"
+  },
+  {
+   "path": "forest/Rock_1_Q_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_1_Q_Color1"
+  },
+  {
+   "path": "forest/Rock_2_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_2_A_Color1"
+  },
+  {
+   "path": "forest/Rock_2_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_2_B_Color1"
+  },
+  {
+   "path": "forest/Rock_2_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_2_C_Color1"
+  },
+  {
+   "path": "forest/Rock_2_D_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_2_D_Color1"
+  },
+  {
+   "path": "forest/Rock_2_E_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_2_E_Color1"
+  },
+  {
+   "path": "forest/Rock_2_F_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_2_F_Color1"
+  },
+  {
+   "path": "forest/Rock_2_G_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_2_G_Color1"
+  },
+  {
+   "path": "forest/Rock_2_H_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_2_H_Color1"
+  },
+  {
+   "path": "forest/Rock_3_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_A_Color1"
+  },
+  {
+   "path": "forest/Rock_3_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_B_Color1"
+  },
+  {
+   "path": "forest/Rock_3_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_C_Color1"
+  },
+  {
+   "path": "forest/Rock_3_D_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_D_Color1"
+  },
+  {
+   "path": "forest/Rock_3_E_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_E_Color1"
+  },
+  {
+   "path": "forest/Rock_3_F_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_F_Color1"
+  },
+  {
+   "path": "forest/Rock_3_G_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_G_Color1"
+  },
+  {
+   "path": "forest/Rock_3_H_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_H_Color1"
+  },
+  {
+   "path": "forest/Rock_3_I_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_I_Color1"
+  },
+  {
+   "path": "forest/Rock_3_J_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_J_Color1"
+  },
+  {
+   "path": "forest/Rock_3_K_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_K_Color1"
+  },
+  {
+   "path": "forest/Rock_3_L_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_L_Color1"
+  },
+  {
+   "path": "forest/Rock_3_M_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_M_Color1"
+  },
+  {
+   "path": "forest/Rock_3_N_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_N_Color1"
+  },
+  {
+   "path": "forest/Rock_3_O_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_O_Color1"
+  },
+  {
+   "path": "forest/Rock_3_P_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_P_Color1"
+  },
+  {
+   "path": "forest/Rock_3_Q_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_Q_Color1"
+  },
+  {
+   "path": "forest/Rock_3_R_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Rock_3_R_Color1"
+  },
+  {
+   "path": "forest/Tree_1_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_1_A_Color1"
+  },
+  {
+   "path": "forest/Tree_1_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_1_B_Color1"
+  },
+  {
+   "path": "forest/Tree_1_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_1_C_Color1"
+  },
+  {
+   "path": "forest/Tree_2_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_2_A_Color1"
+  },
+  {
+   "path": "forest/Tree_2_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_2_B_Color1"
+  },
+  {
+   "path": "forest/Tree_2_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_2_C_Color1"
+  },
+  {
+   "path": "forest/Tree_2_D_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_2_D_Color1"
+  },
+  {
+   "path": "forest/Tree_2_E_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_2_E_Color1"
+  },
+  {
+   "path": "forest/Tree_3_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_3_A_Color1"
+  },
+  {
+   "path": "forest/Tree_3_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_3_B_Color1"
+  },
+  {
+   "path": "forest/Tree_3_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_3_C_Color1"
+  },
+  {
+   "path": "forest/Tree_4_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_4_A_Color1"
+  },
+  {
+   "path": "forest/Tree_4_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_4_B_Color1"
+  },
+  {
+   "path": "forest/Tree_4_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_4_C_Color1"
+  },
+  {
+   "path": "forest/Tree_Bare_1_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_Bare_1_A_Color1"
+  },
+  {
+   "path": "forest/Tree_Bare_1_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_Bare_1_B_Color1"
+  },
+  {
+   "path": "forest/Tree_Bare_1_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_Bare_1_C_Color1"
+  },
+  {
+   "path": "forest/Tree_Bare_2_A_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_Bare_2_A_Color1"
+  },
+  {
+   "path": "forest/Tree_Bare_2_B_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_Bare_2_B_Color1"
+  },
+  {
+   "path": "forest/Tree_Bare_2_C_Color1.gltf",
+   "pack": "forest",
+   "group": "",
+   "name": "Tree_Bare_2_C_Color1"
+  },
+  {
+   "path": "halloween/arch.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "arch"
+  },
+  {
+   "path": "halloween/arch_gate.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "arch_gate"
+  },
+  {
+   "path": "halloween/bench.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "bench"
+  },
+  {
+   "path": "halloween/bench_decorated.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "bench_decorated"
+  },
+  {
+   "path": "halloween/bone_A.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "bone_A"
+  },
+  {
+   "path": "halloween/bone_B.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "bone_B"
+  },
+  {
+   "path": "halloween/bone_C.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "bone_C"
+  },
+  {
+   "path": "halloween/candle.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "candle"
+  },
+  {
+   "path": "halloween/candle_melted.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "candle_melted"
+  },
+  {
+   "path": "halloween/candle_thin.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "candle_thin"
+  },
+  {
+   "path": "halloween/candle_triple.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "candle_triple"
+  },
+  {
+   "path": "halloween/coffin.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "coffin"
+  },
+  {
+   "path": "halloween/coffin_decorated.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "coffin_decorated"
+  },
+  {
+   "path": "halloween/crypt.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "crypt"
+  },
+  {
+   "path": "halloween/fence.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "fence"
+  },
+  {
+   "path": "halloween/fence_broken.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "fence_broken"
+  },
+  {
+   "path": "halloween/fence_gate.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "fence_gate"
+  },
+  {
+   "path": "halloween/fence_pillar.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "fence_pillar"
+  },
+  {
+   "path": "halloween/fence_pillar_broken.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "fence_pillar_broken"
+  },
+  {
+   "path": "halloween/fence_seperate.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "fence_seperate"
+  },
+  {
+   "path": "halloween/fence_seperate_broken.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "fence_seperate_broken"
+  },
+  {
+   "path": "halloween/floor_dirt.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "floor_dirt"
+  },
+  {
+   "path": "halloween/floor_dirt_grave.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "floor_dirt_grave"
+  },
+  {
+   "path": "halloween/floor_dirt_small.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "floor_dirt_small"
+  },
+  {
+   "path": "halloween/grave_A.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "grave_A"
+  },
+  {
+   "path": "halloween/grave_A_destroyed.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "grave_A_destroyed"
+  },
+  {
+   "path": "halloween/grave_B.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "grave_B"
+  },
+  {
+   "path": "halloween/gravemarker_A.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "gravemarker_A"
+  },
+  {
+   "path": "halloween/gravemarker_B.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "gravemarker_B"
+  },
+  {
+   "path": "halloween/gravestone.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "gravestone"
+  },
+  {
+   "path": "halloween/lantern_hanging.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "lantern_hanging"
+  },
+  {
+   "path": "halloween/lantern_standing.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "lantern_standing"
+  },
+  {
+   "path": "halloween/path_A.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "path_A"
+  },
+  {
+   "path": "halloween/path_B.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "path_B"
+  },
+  {
+   "path": "halloween/path_C.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "path_C"
+  },
+  {
+   "path": "halloween/path_D.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "path_D"
+  },
+  {
+   "path": "halloween/pillar.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "pillar"
+  },
+  {
+   "path": "halloween/plaque.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "plaque"
+  },
+  {
+   "path": "halloween/plaque_candles.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "plaque_candles"
+  },
+  {
+   "path": "halloween/post.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "post"
+  },
+  {
+   "path": "halloween/post_lantern.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "post_lantern"
+  },
+  {
+   "path": "halloween/post_skull.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "post_skull"
+  },
+  {
+   "path": "halloween/pumpkin_orange.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "pumpkin_orange"
+  },
+  {
+   "path": "halloween/pumpkin_orange_jackolantern.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "pumpkin_orange_jackolantern"
+  },
+  {
+   "path": "halloween/pumpkin_orange_small.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "pumpkin_orange_small"
+  },
+  {
+   "path": "halloween/pumpkin_yellow.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "pumpkin_yellow"
+  },
+  {
+   "path": "halloween/pumpkin_yellow_jackolantern.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "pumpkin_yellow_jackolantern"
+  },
+  {
+   "path": "halloween/pumpkin_yellow_small.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "pumpkin_yellow_small"
+  },
+  {
+   "path": "halloween/ribcage.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "ribcage"
+  },
+  {
+   "path": "halloween/shrine.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "shrine"
+  },
+  {
+   "path": "halloween/shrine_candles.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "shrine_candles"
+  },
+  {
+   "path": "halloween/skull.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "skull"
+  },
+  {
+   "path": "halloween/skull_candle.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "skull_candle"
+  },
+  {
+   "path": "halloween/tree_dead_large.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "tree_dead_large"
+  },
+  {
+   "path": "halloween/tree_dead_large_decorated.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "tree_dead_large_decorated"
+  },
+  {
+   "path": "halloween/tree_dead_medium.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "tree_dead_medium"
+  },
+  {
+   "path": "halloween/tree_dead_small.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "tree_dead_small"
+  },
+  {
+   "path": "halloween/tree_pine_orange_large.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "tree_pine_orange_large"
+  },
+  {
+   "path": "halloween/tree_pine_orange_medium.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "tree_pine_orange_medium"
+  },
+  {
+   "path": "halloween/tree_pine_orange_small.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "tree_pine_orange_small"
+  },
+  {
+   "path": "halloween/tree_pine_yellow_large.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "tree_pine_yellow_large"
+  },
+  {
+   "path": "halloween/tree_pine_yellow_medium.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "tree_pine_yellow_medium"
+  },
+  {
+   "path": "halloween/tree_pine_yellow_small.gltf",
+   "pack": "halloween",
+   "group": "",
+   "name": "tree_pine_yellow_small"
+  },
+  {
+   "path": "medieval/blue/building_archeryrange_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_archeryrange_blue"
+  },
+  {
+   "path": "medieval/blue/building_barracks_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_barracks_blue"
+  },
+  {
+   "path": "medieval/blue/building_blacksmith_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_blacksmith_blue"
+  },
+  {
+   "path": "medieval/blue/building_castle_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_castle_blue"
+  },
+  {
+   "path": "medieval/blue/building_church_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_church_blue"
+  },
+  {
+   "path": "medieval/blue/building_home_A_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_home_A_blue"
+  },
+  {
+   "path": "medieval/blue/building_home_B_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_home_B_blue"
+  },
+  {
+   "path": "medieval/blue/building_lumbermill_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_lumbermill_blue"
+  },
+  {
+   "path": "medieval/blue/building_market_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_market_blue"
+  },
+  {
+   "path": "medieval/blue/building_mine_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_mine_blue"
+  },
+  {
+   "path": "medieval/blue/building_tavern_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_tavern_blue"
+  },
+  {
+   "path": "medieval/blue/building_tower_A_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_tower_A_blue"
+  },
+  {
+   "path": "medieval/blue/building_tower_B_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_tower_B_blue"
+  },
+  {
+   "path": "medieval/blue/building_tower_base_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_tower_base_blue"
+  },
+  {
+   "path": "medieval/blue/building_tower_catapult_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_tower_catapult_blue"
+  },
+  {
+   "path": "medieval/blue/building_watermill_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_watermill_blue"
+  },
+  {
+   "path": "medieval/blue/building_well_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_well_blue"
+  },
+  {
+   "path": "medieval/blue/building_windmill_blue.gltf",
+   "pack": "medieval",
+   "group": "blue",
+   "name": "building_windmill_blue"
+  },
+  {
+   "path": "medieval/nature/cloud_big.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "cloud_big"
+  },
+  {
+   "path": "medieval/nature/cloud_small.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "cloud_small"
+  },
+  {
+   "path": "medieval/nature/hill_single_A.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "hill_single_A"
+  },
+  {
+   "path": "medieval/nature/hill_single_B.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "hill_single_B"
+  },
+  {
+   "path": "medieval/nature/hill_single_C.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "hill_single_C"
+  },
+  {
+   "path": "medieval/nature/hills_A.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "hills_A"
+  },
+  {
+   "path": "medieval/nature/hills_A_trees.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "hills_A_trees"
+  },
+  {
+   "path": "medieval/nature/hills_B.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "hills_B"
+  },
+  {
+   "path": "medieval/nature/hills_B_trees.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "hills_B_trees"
+  },
+  {
+   "path": "medieval/nature/hills_C.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "hills_C"
+  },
+  {
+   "path": "medieval/nature/hills_C_trees.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "hills_C_trees"
+  },
+  {
+   "path": "medieval/nature/mountain_A.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "mountain_A"
+  },
+  {
+   "path": "medieval/nature/mountain_A_grass.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "mountain_A_grass"
+  },
+  {
+   "path": "medieval/nature/mountain_A_grass_trees.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "mountain_A_grass_trees"
+  },
+  {
+   "path": "medieval/nature/mountain_B.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "mountain_B"
+  },
+  {
+   "path": "medieval/nature/mountain_B_grass.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "mountain_B_grass"
+  },
+  {
+   "path": "medieval/nature/mountain_B_grass_trees.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "mountain_B_grass_trees"
+  },
+  {
+   "path": "medieval/nature/mountain_C.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "mountain_C"
+  },
+  {
+   "path": "medieval/nature/mountain_C_grass.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "mountain_C_grass"
+  },
+  {
+   "path": "medieval/nature/mountain_C_grass_trees.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "mountain_C_grass_trees"
+  },
+  {
+   "path": "medieval/nature/rock_single_A.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "rock_single_A"
+  },
+  {
+   "path": "medieval/nature/rock_single_B.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "rock_single_B"
+  },
+  {
+   "path": "medieval/nature/rock_single_C.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "rock_single_C"
+  },
+  {
+   "path": "medieval/nature/rock_single_D.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "rock_single_D"
+  },
+  {
+   "path": "medieval/nature/rock_single_E.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "rock_single_E"
+  },
+  {
+   "path": "medieval/nature/tree_single_A.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "tree_single_A"
+  },
+  {
+   "path": "medieval/nature/tree_single_A_cut.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "tree_single_A_cut"
+  },
+  {
+   "path": "medieval/nature/tree_single_B.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "tree_single_B"
+  },
+  {
+   "path": "medieval/nature/tree_single_B_cut.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "tree_single_B_cut"
+  },
+  {
+   "path": "medieval/nature/trees_A_cut.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "trees_A_cut"
+  },
+  {
+   "path": "medieval/nature/trees_A_large.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "trees_A_large"
+  },
+  {
+   "path": "medieval/nature/trees_A_medium.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "trees_A_medium"
+  },
+  {
+   "path": "medieval/nature/trees_A_small.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "trees_A_small"
+  },
+  {
+   "path": "medieval/nature/trees_B_cut.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "trees_B_cut"
+  },
+  {
+   "path": "medieval/nature/trees_B_large.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "trees_B_large"
+  },
+  {
+   "path": "medieval/nature/trees_B_medium.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "trees_B_medium"
+  },
+  {
+   "path": "medieval/nature/trees_B_small.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "trees_B_small"
+  },
+  {
+   "path": "medieval/nature/waterlily_A.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "waterlily_A"
+  },
+  {
+   "path": "medieval/nature/waterlily_B.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "waterlily_B"
+  },
+  {
+   "path": "medieval/nature/waterplant_A.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "waterplant_A"
+  },
+  {
+   "path": "medieval/nature/waterplant_B.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "waterplant_B"
+  },
+  {
+   "path": "medieval/nature/waterplant_C.gltf",
+   "pack": "medieval",
+   "group": "nature",
+   "name": "waterplant_C"
+  },
+  {
+   "path": "medieval/neutral/building_bridge_A.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "building_bridge_A"
+  },
+  {
+   "path": "medieval/neutral/building_bridge_B.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "building_bridge_B"
+  },
+  {
+   "path": "medieval/neutral/building_destroyed.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "building_destroyed"
+  },
+  {
+   "path": "medieval/neutral/building_dirt.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "building_dirt"
+  },
+  {
+   "path": "medieval/neutral/building_grain.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "building_grain"
+  },
+  {
+   "path": "medieval/neutral/building_scaffolding.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "building_scaffolding"
+  },
+  {
+   "path": "medieval/neutral/building_stage_A.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "building_stage_A"
+  },
+  {
+   "path": "medieval/neutral/building_stage_B.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "building_stage_B"
+  },
+  {
+   "path": "medieval/neutral/building_stage_C.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "building_stage_C"
+  },
+  {
+   "path": "medieval/neutral/fence_stone_straight.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "fence_stone_straight"
+  },
+  {
+   "path": "medieval/neutral/fence_stone_straight_gate.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "fence_stone_straight_gate"
+  },
+  {
+   "path": "medieval/neutral/fence_wood_straight.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "fence_wood_straight"
+  },
+  {
+   "path": "medieval/neutral/fence_wood_straight_gate.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "fence_wood_straight_gate"
+  },
+  {
+   "path": "medieval/neutral/projectile_catapult.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "projectile_catapult"
+  },
+  {
+   "path": "medieval/neutral/wall_corner_A_gate.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "wall_corner_A_gate"
+  },
+  {
+   "path": "medieval/neutral/wall_corner_A_inside.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "wall_corner_A_inside"
+  },
+  {
+   "path": "medieval/neutral/wall_corner_A_outside.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "wall_corner_A_outside"
+  },
+  {
+   "path": "medieval/neutral/wall_corner_B_inside.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "wall_corner_B_inside"
+  },
+  {
+   "path": "medieval/neutral/wall_corner_B_outside.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "wall_corner_B_outside"
+  },
+  {
+   "path": "medieval/neutral/wall_straight.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "wall_straight"
+  },
+  {
+   "path": "medieval/neutral/wall_straight_gate.gltf",
+   "pack": "medieval",
+   "group": "neutral",
+   "name": "wall_straight_gate"
+  },
+  {
+   "path": "medieval/props/barrel.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "barrel"
+  },
+  {
+   "path": "medieval/props/bucket_arrows.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "bucket_arrows"
+  },
+  {
+   "path": "medieval/props/bucket_empty.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "bucket_empty"
+  },
+  {
+   "path": "medieval/props/bucket_water.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "bucket_water"
+  },
+  {
+   "path": "medieval/props/crate_A_big.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "crate_A_big"
+  },
+  {
+   "path": "medieval/props/crate_A_small.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "crate_A_small"
+  },
+  {
+   "path": "medieval/props/crate_B_big.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "crate_B_big"
+  },
+  {
+   "path": "medieval/props/crate_B_small.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "crate_B_small"
+  },
+  {
+   "path": "medieval/props/crate_long_A.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "crate_long_A"
+  },
+  {
+   "path": "medieval/props/crate_long_B.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "crate_long_B"
+  },
+  {
+   "path": "medieval/props/crate_long_C.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "crate_long_C"
+  },
+  {
+   "path": "medieval/props/crate_long_empty.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "crate_long_empty"
+  },
+  {
+   "path": "medieval/props/crate_open.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "crate_open"
+  },
+  {
+   "path": "medieval/props/flag_blue.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "flag_blue"
+  },
+  {
+   "path": "medieval/props/flag_green.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "flag_green"
+  },
+  {
+   "path": "medieval/props/flag_red.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "flag_red"
+  },
+  {
+   "path": "medieval/props/flag_yellow.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "flag_yellow"
+  },
+  {
+   "path": "medieval/props/ladder.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "ladder"
+  },
+  {
+   "path": "medieval/props/pallet.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "pallet"
+  },
+  {
+   "path": "medieval/props/resource_lumber.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "resource_lumber"
+  },
+  {
+   "path": "medieval/props/resource_stone.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "resource_stone"
+  },
+  {
+   "path": "medieval/props/sack.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "sack"
+  },
+  {
+   "path": "medieval/props/target.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "target"
+  },
+  {
+   "path": "medieval/props/tent.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "tent"
+  },
+  {
+   "path": "medieval/props/weaponrack.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "weaponrack"
+  },
+  {
+   "path": "medieval/props/wheelbarrow.gltf",
+   "pack": "medieval",
+   "group": "props",
+   "name": "wheelbarrow"
+  },
+  {
+   "path": "medieval/tiles/base/hex_grass.gltf",
+   "pack": "medieval",
+   "group": "tiles/base",
+   "name": "hex_grass"
+  },
+  {
+   "path": "medieval/tiles/base/hex_grass_bottom.gltf",
+   "pack": "medieval",
+   "group": "tiles/base",
+   "name": "hex_grass_bottom"
+  },
+  {
+   "path": "medieval/tiles/base/hex_grass_sloped_high.gltf",
+   "pack": "medieval",
+   "group": "tiles/base",
+   "name": "hex_grass_sloped_high"
+  },
+  {
+   "path": "medieval/tiles/base/hex_grass_sloped_low.gltf",
+   "pack": "medieval",
+   "group": "tiles/base",
+   "name": "hex_grass_sloped_low"
+  },
+  {
+   "path": "medieval/tiles/base/hex_water.gltf",
+   "pack": "medieval",
+   "group": "tiles/base",
+   "name": "hex_water"
+  },
+  {
+   "path": "medieval/tiles/coast/waterless/hex_coast_A_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/coast/waterless",
+   "name": "hex_coast_A_waterless"
+  },
+  {
+   "path": "medieval/tiles/coast/waterless/hex_coast_B_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/coast/waterless",
+   "name": "hex_coast_B_waterless"
+  },
+  {
+   "path": "medieval/tiles/coast/waterless/hex_coast_C_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/coast/waterless",
+   "name": "hex_coast_C_waterless"
+  },
+  {
+   "path": "medieval/tiles/coast/waterless/hex_coast_D_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/coast/waterless",
+   "name": "hex_coast_D_waterless"
+  },
+  {
+   "path": "medieval/tiles/coast/waterless/hex_coast_E_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/coast/waterless",
+   "name": "hex_coast_E_waterless"
+  },
+  {
+   "path": "medieval/tiles/coast/hex_coast_A.gltf",
+   "pack": "medieval",
+   "group": "tiles/coast",
+   "name": "hex_coast_A"
+  },
+  {
+   "path": "medieval/tiles/coast/hex_coast_B.gltf",
+   "pack": "medieval",
+   "group": "tiles/coast",
+   "name": "hex_coast_B"
+  },
+  {
+   "path": "medieval/tiles/coast/hex_coast_C.gltf",
+   "pack": "medieval",
+   "group": "tiles/coast",
+   "name": "hex_coast_C"
+  },
+  {
+   "path": "medieval/tiles/coast/hex_coast_D.gltf",
+   "pack": "medieval",
+   "group": "tiles/coast",
+   "name": "hex_coast_D"
+  },
+  {
+   "path": "medieval/tiles/coast/hex_coast_E.gltf",
+   "pack": "medieval",
+   "group": "tiles/coast",
+   "name": "hex_coast_E"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_A_curvy_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_A_curvy_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_A_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_A_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_B_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_B_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_C_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_C_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_crossing_A_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_crossing_A_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_crossing_B_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_crossing_B_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_D_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_D_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_E_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_E_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_F_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_F_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_G_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_G_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_H_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_H_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_I_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_I_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_J_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_J_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_K_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_K_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/waterless/hex_river_L_waterless.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers/waterless",
+   "name": "hex_river_L_waterless"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_A.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_A"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_A_curvy.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_A_curvy"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_B.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_B"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_C.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_C"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_crossing_A.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_crossing_A"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_crossing_B.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_crossing_B"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_D.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_D"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_E.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_E"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_F.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_F"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_G.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_G"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_H.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_H"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_I.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_I"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_J.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_J"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_K.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_K"
+  },
+  {
+   "path": "medieval/tiles/rivers/hex_river_L.gltf",
+   "pack": "medieval",
+   "group": "tiles/rivers",
+   "name": "hex_river_L"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_A.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_A"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_A_sloped_high.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_A_sloped_high"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_A_sloped_low.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_A_sloped_low"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_B.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_B"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_C.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_C"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_D.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_D"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_E.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_E"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_F.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_F"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_G.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_G"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_H.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_H"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_I.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_I"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_J.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_J"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_K.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_K"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_L.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_L"
+  },
+  {
+   "path": "medieval/tiles/roads/hex_road_M.gltf",
+   "pack": "medieval",
+   "group": "tiles/roads",
+   "name": "hex_road_M"
+  },
+  {
+   "path": "skeletons/characters/Skeleton_Mage.glb",
+   "pack": "skeletons",
+   "group": "characters",
+   "name": "Skeleton_Mage"
+  },
+  {
+   "path": "skeletons/characters/Skeleton_Minion.glb",
+   "pack": "skeletons",
+   "group": "characters",
+   "name": "Skeleton_Minion"
+  },
+  {
+   "path": "skeletons/characters/Skeleton_Rogue.glb",
+   "pack": "skeletons",
+   "group": "characters",
+   "name": "Skeleton_Rogue"
+  },
+  {
+   "path": "skeletons/characters/Skeleton_Warrior.glb",
+   "pack": "skeletons",
+   "group": "characters",
+   "name": "Skeleton_Warrior"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Arrow.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Arrow"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Arrow_Broken.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Arrow_Broken"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Arrow_Broken_Half.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Arrow_Broken_Half"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Arrow_Half.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Arrow_Half"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Axe.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Axe"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Blade.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Blade"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Crossbow.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Crossbow"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Quiver.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Quiver"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Shield_Large_A.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Shield_Large_A"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Shield_Large_B.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Shield_Large_B"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Shield_Small_A.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Shield_Small_A"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Shield_Small_B.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Shield_Small_B"
+  },
+  {
+   "path": "skeletons/items/Skeleton_Staff.gltf",
+   "pack": "skeletons",
+   "group": "items",
+   "name": "Skeleton_Staff"
+  }
+ ],
+ "animations": [
+  "animations/Rig_Medium_CombatMelee.glb",
+  "animations/Rig_Medium_CombatRanged.glb",
+  "animations/Rig_Medium_General.glb",
+  "animations/Rig_Medium_MovementAdvanced.glb",
+  "animations/Rig_Medium_MovementBasic.glb",
+  "animations/Rig_Medium_Simulation.glb",
+  "animations/Rig_Medium_Special.glb",
+  "animations/Rig_Medium_Tools.glb"
+ ]
+}
